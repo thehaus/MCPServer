@@ -1,0 +1,23 @@
+{
+  "name": "knowledge-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server that surfaces domain knowledge markdown files",
+  "type": "module",
+  "bin": {
+    "knowledge-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}
